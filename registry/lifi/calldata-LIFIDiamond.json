@@ -64,7 +64,7 @@
   },
   "metadata": {
     "owner": "LI.FI",
-    "info": { "url": "https://li.fi" },
+    "info": { "url": "https://li.fi/" },
     "constants": {
       "addressAsEth": "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE",
       "addressAsNull": "0x0000000000000000000000000000000000000000"
